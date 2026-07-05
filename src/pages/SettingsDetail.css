@@ -1,0 +1,139 @@
+.settings-detail {
+  padding: var(--space-lg);
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--white);
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-detail__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.settings-detail__back {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: var(--gray-100);
+  color: var(--gray-700);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.settings-detail__header h1 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.settings-detail__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.settings-detail__icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: var(--primary-50);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto var(--space-md);
+}
+
+.settings-detail__text {
+  width: 100%;
+  color: var(--gray-700);
+  line-height: 1.6;
+}
+
+.settings-detail__text p {
+  margin-bottom: var(--space-md);
+}
+
+/* Language Selector Styles */
+.settings-detail__language-selector {
+  width: 100%;
+}
+
+.settings-detail__language-selector h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--gray-800);
+  text-align: center;
+}
+
+.language-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: var(--white);
+  border: 2px solid var(--gray-100);
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.language-option:hover {
+  background: var(--gray-50);
+  border-color: var(--gray-200);
+}
+
+.language-option.active {
+  background: var(--primary-50);
+  border-color: var(--primary);
+}
+
+.language-option__label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.language-option.active .language-option__label {
+  color: var(--primary);
+}
+
+.language-option i {
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.settings-detail__note {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  line-height: 1.5;
+  background: #fff9c4;
+  padding: 16px;
+  border-radius: 12px;
+  border-left: 4px solid #fbc02d;
+  margin-top: 20px;
+}
+
+.settings-detail__footer {
+  margin-top: var(--space-xl);
+}
